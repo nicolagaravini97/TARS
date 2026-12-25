@@ -2,7 +2,9 @@
 
 A walking replica of TARS, built as a high school project. It moves on crank mechanisms driven by servos, measures distance with infrared sensors and uses an inertial measurement unit to time its steps.
 
-![The finished TARS robot](media/20160704_213355%20(1).jpg)
+<p align="center">
+  <img src="media/20160704_213355%20(1).jpg" alt="The finished TARS robot" width="400">
+</p>
 
 ## Features
 
