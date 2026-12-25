@@ -4,14 +4,14 @@ A walking replica of TARS, built as a high school project. It moves on crank mec
 
 ![The finished TARS robot](media/20160704_213355%20(1).jpg)
 
-[Watch it in action](media/20160704_213003%20(1)%20(1).mp4)
-
 ## Features
 
 - Walking gait driven by six servos and LEGO Technic crank linkages
 - Infrared distance sensing to decide how long to walk before changing phase
 - Tilt feedback from the IMU to synchronise the transition steps
 - Chassis made of wood, LEGO Technic and 3D-printed parts
+
+https://github.com/user-attachments/assets/23b700dc-b42d-42f7-aab3-8fb73a493eee
 
 ## Hardware
 
