@@ -13,7 +13,9 @@ A walking replica of TARS, built as a high school project. It moves on crank mec
 - Tilt feedback from the IMU to synchronise the transition steps
 - Chassis made of wood, LEGO Technic and 3D-printed parts
 
-https://github.com/user-attachments/assets/23b700dc-b42d-42f7-aab3-8fb73a493eee
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/23b700dc-b42d-42f7-aab3-8fb73a493eee" width="400" controls></video>
+</div>
 
 ## Hardware
 
